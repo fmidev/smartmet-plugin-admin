@@ -1,0 +1,14 @@
+{
+  "schema": "smartmet-config-schema/1",
+  "module": "plugins.admin",
+  "package": "smartmet-plugin-admin",
+  "format": "libconfig",
+  "doc": "Admin plugin: /admin requests of a backend server; the protected ones need basic authentication.",
+  "root": {
+    "type": "group",
+    "settings": {
+      "user": { "type": "string", "mandatory": true, "doc": "Basic authentication user of the protected admin requests." },
+      "password": { "type": "string", "mandatory": true, "secret": true, "doc": "Basic authentication password of the protected admin requests." }
+    }
+  }
+}
