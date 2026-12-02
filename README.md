@@ -250,6 +250,21 @@ The columns are described in the
 [admin requests documentation](https://github.com/fmidev/smartmet-server/blob/master/docs/Admin-Requests.md#loaded-packages)
 of the server.
 
+### Changelog
+
+The recent changelog entries of the loaded SmartMet packages, read from the package database, can
+be listed with
+
+    http://data.fmi.fi/Server1/admin?what=changelog
+
+* The querystring option `days` limits the entries to the last N days. The default is 30, 0 lists all entries.
+* The querystring option `package` limits the output to one package.
+* The querystring option `format` can be used to change the output format.
+
+The columns are described in the
+[admin requests documentation](https://github.com/fmidev/smartmet-server/blob/master/docs/Admin-Requests.md#changelog)
+of the server.
+
 ### Querydata producers
 
 The querydata producers configured to the server can be listed with
