@@ -2,7 +2,7 @@
 %define SPECNAME smartmet-plugin-%{DIRNAME}
 Summary: BrainStorm admin plugin
 Name: %{SPECNAME}
-Version: 26.11.13
+Version: 26.12.3
 Release: 1%{?dist}.fmi
 License: MIT
 Group: SmartMet/Plugins
@@ -21,21 +21,21 @@ BuildRequires: gcc-c++
 BuildRequires: make
 BuildRequires: libcurl-devel
 BuildRequires: %{smartmet_boost}-devel
-BuildRequires: smartmet-library-macgyver-devel >= 26.10.16
-BuildRequires: smartmet-library-timeseries-devel >= 26.10.16
-BuildRequires: smartmet-library-spine-devel >= 26.10.16
-BuildRequires: smartmet-engine-contour-devel >= 26.10.16
-BuildRequires: smartmet-engine-geonames-devel >= 26.10.16
-BuildRequires: smartmet-engine-sputnik-devel >= 26.10.16
-BuildRequires: smartmet-engine-querydata-devel >= 26.10.16
-BuildRequires: smartmet-engine-observation-devel >= 26.10.16
-BuildRequires: smartmet-engine-grid-devel >= 26.10.16
-Requires: smartmet-library-macgyver >= 26.10.17
-Requires: smartmet-server >= 26.10.17
-Requires: smartmet-library-spine >= 26.10.17
-Requires: smartmet-engine-geonames >= 26.10.17
-Requires: smartmet-engine-grid >= 26.10.17
-Requires: smartmet-engine-querydata >= 26.10.17
+BuildRequires: smartmet-library-macgyver-devel >= 26.12.3
+BuildRequires: smartmet-library-timeseries-devel >= 26.12.3
+BuildRequires: smartmet-library-spine-devel >= 26.12.3
+BuildRequires: smartmet-engine-contour-devel >= 26.12.3-2
+BuildRequires: smartmet-engine-geonames-devel >= 26.12.3-2
+BuildRequires: smartmet-engine-sputnik-devel >= 26.12.3
+BuildRequires: smartmet-engine-querydata-devel >= 26.12.3
+BuildRequires: smartmet-engine-observation-devel >= 26.12.3
+BuildRequires: smartmet-engine-grid-devel >= 26.12.3
+Requires: smartmet-library-macgyver >= 26.12.3
+Requires: smartmet-server >= 26.12.3
+Requires: smartmet-library-spine >= 26.12.3
+Requires: smartmet-engine-geonames >= 26.12.3-2
+Requires: smartmet-engine-grid >= 26.12.3
+Requires: smartmet-engine-querydata >= 26.12.3
 Provides: %{SPECNAME}
 Obsoletes: smartmet-brainstorm-admin < 16.11.1
 Obsoletes: smartmet-brainstorm-admin-debuginfo < 16.11.1
@@ -63,6 +63,9 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(0664,root,root,0775)
 
 %changelog
+* Thu Dec 3 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.3-1.fmi
+- Repackaged due to the ABI change of the date library in macgyver
+
 * Fri Nov 13 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.11.13-1.fmi
 - Include cleanup: files include what they use, unnecessary includes removed. No functional changes
 
